@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://cavellio.vercel.app/</loc>
+    <loc>https://xxxxxxx/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/menu.html</loc>
+    <loc>https://xxxxxxx/menu.html</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/booking.html</loc>
+    <loc>https://xxxxxxx/booking.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/about.html</loc>
+    <loc>https://xxxxxxx/about.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/contact.html</loc>
+    <loc>https://xxxxxxx/contact.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/gallery.html</loc>
+    <loc>https://xxxxxxx/gallery.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/aromatic-taste.html</loc>
+    <loc>https://xxxxxxx/aromatic-taste.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/delicious-foods.html</loc>
+    <loc>https://xxxxxxx/delicious-foods.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/make-your-party.html</loc>
+    <loc>https://xxxxxxx/make-your-party.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cavellio.vercel.app/blog.html</loc>
+    <loc>https://xxxxxxx/blog.html</loc>
     <priority>0.6</priority>
   </url>
 </urlset>
